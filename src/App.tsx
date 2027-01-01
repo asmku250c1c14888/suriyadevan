@@ -165,9 +165,9 @@ export default function App() {
               <span>{portfolio.location}</span>
             </div>
 
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-syne font-extrabold tracking-tight leading-[1.08] text-[#141413]">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-syne font-extrabold tracking-tight leading-[1.15] text-[#141413]">
               Search Intelligence, <br />
-              <span className="font-editorial italic font-normal text-[#C84B31] text-6xl sm:text-7xl lg:text-8xl">AI Visibility</span> & Brand Craft.
+              <span className="font-editorial italic font-normal text-[#C84B31] text-5xl sm:text-6xl lg:text-7xl">AI Visibility</span> & Brand Craft.
             </h1>
 
             <p className="text-lg text-[#57544E] font-normal leading-relaxed max-w-2xl">
